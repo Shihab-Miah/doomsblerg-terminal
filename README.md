@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="DoomsBlerg Terminal Mascot" width="140" />
+</p>
+
 # 💀 DoomsBlerg Terminal
 
 > **Bloomberg Terminal power. Zero gatekeeping. No $30,000/year bill.**
