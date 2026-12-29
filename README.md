@@ -2,6 +2,12 @@
   <img src="assets/logo.png" alt="DoomsBlerg Terminal Mascot" width="140" />
 </p>
 
+<p align="center">
+  <a href="https://www.agensi.io/skills/doomsblerg-terminal"><img src="https://img.shields.io/badge/Agensi_Skill-Free_Live-86A873?style=flat-square" alt="Live on Agensi" /></a>
+  <a href="https://github.com/Shihab-Miah/doomsblerg-terminal/actions/workflows/ci.yml"><img src="https://github.com/Shihab-Miah/doomsblerg-terminal/actions/workflows/ci.yml/badge.svg" alt="Python CI" /></a>
+  <a href="https://github.com/Shihab-Miah/doomsblerg-terminal/blob/main/SKILL.md"><img src="https://img.shields.io/badge/SKILL.md-Ready-1F2F28?style=flat-square" alt="SKILL.md Ready" /></a>
+</p>
+
 # 💀 DoomsBlerg Terminal
 
 > **Bloomberg Terminal power. Zero gatekeeping. No $30,000/year bill.**
